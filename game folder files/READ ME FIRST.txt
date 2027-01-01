@@ -1,0 +1,10 @@
+Copy the csgo folder in here into your own game folder.
+
+csgo\materials\csgo_project
+  The plain materials for the Montage Maker's film layers: green screen, depth,
+  outlines and nothing at all. client_movie_layers.cpp in the GC repository
+  draws the game with them. Players only need them for filming.
+
+csgo\panorama\images
+  Five small pictures for the light in the case opening. The other pictures of
+  the menus are put there by the tools in the menu folder.

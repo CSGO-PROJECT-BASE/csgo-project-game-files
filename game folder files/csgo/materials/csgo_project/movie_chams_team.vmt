@@ -1,0 +1,11 @@
+"UnlitGeneric"
+{
+	// CHAMS (18 Dec 2026): a team mate in the X-ray layer. Pure green, a key
+	// the launcher turns into the colour picked for your own team. Drawn over
+	// walls ($ignorez; the game also sets it when the material is loaded).
+	"$basetexture" "csgo_project/movie_white"
+	"$color" "[0 1 0]"
+	"$model" "1"
+	"$ignorez" "1"
+	"$nofog" "1"
+}

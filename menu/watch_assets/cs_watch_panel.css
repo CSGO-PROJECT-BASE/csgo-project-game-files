@@ -1,0 +1,419 @@
+/* CS:GO Project: the Watch tab's Case Watch and Your Matches panels
+   (8 Dec 2026, menu/pbin_watch.py). Launcher colours: white #f2f5f9,
+   blue #4e82ff, night #0b111c. Fonts as the watermark (cs_watermark.css). */
+
+.cs-watch
+{
+	/* Valve's own content panel colour, the same as their Watch tabs
+	   (mainmenu_watch.css, subsection-content__background-color). */
+	background-color: contentPanelBackground;
+}
+
+.cs-watch Label
+{
+	text-shadow: 0px 1px 2px 1.0 #00000099;
+}
+
+.cs-watch .hidden
+{
+	visibility: collapse;
+}
+
+.cs-watch-page
+{
+	width: 100%;
+	height: 100%;
+	flow-children: down;
+	padding: 26px 34px 20px 34px;
+}
+
+.cs-watch-head
+{
+	width: 100%;
+	flow-children: down;
+	margin-bottom: 20px;
+}
+
+.cs-watch-head__tools
+{
+	horizontal-align: right;
+	vertical-align: top;
+	flow-children: right;
+	margin-top: -50px;
+}
+
+.cs-watch-brand
+{
+	flow-children: right;
+}
+
+.cs-watch-brand__word
+{
+	font-family: CSBrand, Stratum2;
+	font-weight: normal;
+	font-size: 34px;
+	color: #f2f5f9;
+}
+
+.cs-watch-brand__word--blue
+{
+	/* CSBrand only has the letters of CS:GO PROJECT (no W, A or H), so
+	   WATCH is in CSText, the same family with every letter. */
+	font-family: CSText, Stratum2;
+	font-weight: normal;
+	color: #4e82ff;
+	margin-left: 9px;
+}
+
+.cs-rec-head__title
+{
+	font-family: Stratum2, notosans;
+	font-size: 30px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	color: #f2f5f9;
+}
+
+.cs-watch-head__sub
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 17px;
+	color: #d2dae6;
+	margin-top: 2px;
+}
+
+.cs-watch-columns
+{
+	width: 100%;
+	height: fill-parent-flow( 1 );
+	/* 10 Dec 2026: not flow-children right with the card filling what is left.
+	   The text in the card was measured before the card had a width, so only
+	   its first line was given room and the rest was cut off. */
+}
+
+.cs-watch-card
+{
+	width: 100%;
+	height: fit-children;
+	max-height: 100%;
+	flow-children: down;
+	padding: 22px 24px;
+	margin-right: 402px;
+	background-color: #00000033;
+	border: 1px solid #ffffff14;
+	border-left: 4px solid #ffffff24;
+	border-radius: 4px;
+	overflow: squish scroll;
+}
+
+.cs-watch-card--ready
+{
+	border-left: 4px solid #4e82ff;
+	background-color: #4e82ff12;
+}
+
+.cs-watch-card__label
+{
+	font-family: Stratum2, notosans;
+	font-size: 14px;
+	font-weight: bold;
+	letter-spacing: 2px;
+	color: #7ea4ff;
+}
+
+.cs-watch-card__title
+{
+	font-family: Stratum2, notosans;
+	font-size: 28px;
+	font-weight: bold;
+	color: #f2f5f9;
+	margin-top: 6px;
+}
+
+.cs-watch-card__body
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 17px;
+	color: #eef2f7;
+	margin-top: 8px;
+	width: 100%;
+}
+
+.cs-watch-card__hint
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 15px;
+	color: #c3ccd8;
+	margin-top: 12px;
+	width: 100%;
+}
+
+.cs-watch-card__buttons
+{
+	flow-children: right-wrap;
+	width: 100%;
+	margin-top: 20px;
+}
+
+.cs-watch-bar
+{
+	width: 100%;
+	height: 8px;
+	margin-top: 16px;
+	background-color: #ffffff14;
+	border-radius: 4px;
+}
+
+.cs-watch-bar__fill
+{
+	height: 100%;
+	width: 3%;
+	background-color: #4e82ff;
+	border-radius: 4px;
+	transition-property: width;
+	transition-duration: 0.4s;
+}
+
+.cs-watch-btn
+{
+	height: 42px;
+	padding: 0px 22px;
+	margin: 0px 10px 10px 0px;
+	background-color: #ffffff1a;
+	border-radius: 3px;
+	transition-property: background-color, opacity;
+	transition-duration: 0.15s;
+}
+
+.cs-watch-btn:hover
+{
+	background-color: #ffffff30;
+}
+
+.cs-watch-btn:disabled
+{
+	opacity: 0.35;
+}
+
+.cs-watch-btn--main
+{
+	background-color: #4e82ff;
+}
+
+.cs-watch-btn--main:hover
+{
+	background-color: #6b97ff;
+}
+
+.cs-watch-btn--quiet
+{
+	background-color: #00000000;
+	border: 1px solid #ffffff2a;
+}
+
+.cs-watch-btn__text
+{
+	vertical-align: center;
+	font-family: Stratum2, notosans;
+	font-size: 15px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	color: #f2f5f9;
+}
+
+.cs-watch-verdict
+{
+	width: 100%;
+	flow-children: down;
+	margin-top: 18px;
+}
+
+.cs-watch-verdict__title
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 17px;
+	color: #f2f5f9;
+	margin-bottom: 10px;
+}
+
+.cs-watch-q
+{
+	width: 100%;
+	flow-children: right;
+	padding: 10px 12px;
+	margin-bottom: 6px;
+	background-color: #ffffff0d;
+	border-radius: 3px;
+	transition-property: background-color;
+	transition-duration: 0.15s;
+}
+
+.cs-watch-q:hover
+{
+	background-color: #ffffff1c;
+}
+
+.cs-watch-q--on
+{
+	background-color: #e0505030;
+}
+
+.cs-watch-q__box
+{
+	width: 24px;
+	height: 24px;
+	vertical-align: center;
+	margin-right: 14px;
+	border: 2px solid #ffffff60;
+	border-radius: 3px;
+}
+
+.cs-watch-q--on .cs-watch-q__box
+{
+	background-color: #e05050;
+	border: 2px solid #e05050;
+}
+
+.cs-watch-q__words
+{
+	flow-children: down;
+	width: fill-parent-flow( 1 );
+}
+
+.cs-watch-q__title
+{
+	font-family: Stratum2, notosans;
+	font-size: 17px;
+	font-weight: bold;
+	color: #f2f5f9;
+}
+
+.cs-watch-q__text
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 14px;
+	color: #c3ccd8;
+	width: 100%;
+}
+
+.cs-watch-side
+{
+	width: 380px;
+	horizontal-align: right;
+	height: fit-children;
+	flow-children: down;
+	padding: 20px 22px;
+	background-color: #00000040;
+	border-radius: 4px;
+}
+
+.cs-watch-side__title
+{
+	font-family: Stratum2, notosans;
+	font-size: 14px;
+	font-weight: bold;
+	letter-spacing: 2px;
+	color: #7ea4ff;
+	margin-bottom: 8px;
+}
+
+.cs-watch-side__line
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 15px;
+	color: #e3e9f1;
+	width: 100%;
+	margin-top: 8px;
+}
+
+.cs-watch-note
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 16px;
+	color: #f2f5f9;
+	background-color: #4e82ff30;
+	padding: 8px 14px;
+	border-radius: 3px;
+	margin-bottom: 12px;
+	width: 100%;
+}
+
+.cs-watch-empty
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 17px;
+	color: #e3e9f1;
+	width: 100%;
+	margin-bottom: 12px;
+}
+
+.cs-rec-list
+{
+	width: 100%;
+	height: fill-parent-flow( 1 );
+	flow-children: down;
+	overflow: squish scroll;
+}
+
+.cs-rec
+{
+	width: 100%;
+	height: 72px;
+	flow-children: right;
+	padding: 10px 14px;
+	margin-bottom: 6px;
+	background-color: #00000033;
+	border-radius: 3px;
+}
+
+.cs-rec:hover
+{
+	background-color: #ffffff16;
+}
+
+.cs-rec__map
+{
+	width: 52px;
+	height: 52px;
+	vertical-align: center;
+	margin-right: 16px;
+}
+
+.cs-rec__words
+{
+	flow-children: down;
+	width: fill-parent-flow( 1 );
+	vertical-align: center;
+}
+
+.cs-rec__title
+{
+	font-family: Stratum2, notosans;
+	font-size: 19px;
+	font-weight: bold;
+	color: #f2f5f9;
+}
+
+.cs-rec__info
+{
+	font-family: notosans, 'Arial Unicode MS';
+	font-size: 14px;
+	color: #c3ccd8;
+	margin-top: 2px;
+}
+
+.cs-rec__watch
+{
+	vertical-align: center;
+	margin: 0px;
+}
+
+.cs-rec__live
+{
+	vertical-align: center;
+	font-family: Stratum2, notosans;
+	font-size: 14px;
+	font-weight: bold;
+	letter-spacing: 1px;
+	color: #e05050;
+}

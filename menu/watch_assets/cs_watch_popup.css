@@ -1,0 +1,131 @@
+/* CS:GO Project: the Case Watch pop-up at the top of the main menu
+   (8 Dec 2026, menu/pbin_watch.py). Launcher colours: white #f2f5f9,
+   blue #4e82ff, night #0b111c. Fonts as the watermark (cs_watermark.css). */
+
+.cs-watch-popup
+{
+	horizontal-align: center;
+	vertical-align: top;
+	margin-top: 22px;
+	width: fit-children;
+	height: fit-children;
+	opacity: 1;
+	transform: translateY( 0px );
+	transition-property: opacity, transform;
+	transition-duration: 0.35s;
+	transition-timing-function: ease-out;
+}
+
+.cs-watch-popup--hidden
+{
+	opacity: 0;
+	transform: translateY( -40px );
+	visibility: collapse;
+}
+
+.cs-watch-popup__card
+{
+	flow-children: right;
+	width: 760px;
+	height: fit-children;
+	/* 10 Dec 2026: no space above and below on the card itself, or the blue
+	   stripe stops short of its edges. The words and buttons have it instead. */
+	padding: 0px 20px 0px 0px;
+	background-color: #0b111c;
+	border: 1px solid #4e82ff88;
+	border-radius: 4px;
+	box-shadow: #000000aa 0px 6px 18px 0px;
+}
+
+.cs-watch-popup__stripe
+{
+	width: 6px;
+	height: 100%;
+	background-color: #4e82ff;
+	margin-right: 18px;
+	border-radius: 3px 0px 0px 3px;
+}
+
+.cs-watch-popup__words
+{
+	flow-children: down;
+	/* A set width: with fill-parent-flow the text was measured before it had
+	   one, and everything after its first line was cut off. */
+	width: 486px;
+	vertical-align: center;
+	margin: 16px 0px;
+}
+
+.cs-watch-popup__brand
+{
+	flow-children: right;
+}
+
+.cs-watch-popup__word
+{
+	font-family: CSBrand, Stratum2;
+	font-weight: normal;
+	font-size: 24px;
+	color: #f2f5f9;
+}
+
+.cs-watch-popup__word--watch
+{
+	/* CSBrand has no W, A or H: WATCH is in CSText, the same family. */
+	font-family: CSText, Stratum2;
+	color: #4e82ff;
+	margin-left: 7px;
+}
+
+.cs-watch-popup__text
+{
+	font-family: Stratum2, notosans;
+	font-size: 16px;
+	color: #c9d3e3;
+	margin-top: 4px;
+	width: 100%;
+}
+
+.cs-watch-popup__buttons
+{
+	flow-children: down;
+	vertical-align: center;
+	margin: 16px 0px 10px 16px;
+}
+
+.cs-watch-popup__btn
+{
+	width: 210px;
+	height: 38px;
+	margin-bottom: 6px;
+	background-color: #ffffff14;
+	border-radius: 3px;
+	transition-property: background-color;
+	transition-duration: 0.15s;
+}
+
+.cs-watch-popup__btn:hover
+{
+	background-color: #ffffff2a;
+}
+
+.cs-watch-popup__btn--main
+{
+	background-color: #4e82ff;
+}
+
+.cs-watch-popup__btn--main:hover
+{
+	background-color: #6b97ff;
+}
+
+.cs-watch-popup__btn Label
+{
+	horizontal-align: center;
+	vertical-align: center;
+	font-family: Stratum2, notosans;
+	font-size: 15px;
+	font-weight: bold;
+	color: #f2f5f9;
+	letter-spacing: 1px;
+}
